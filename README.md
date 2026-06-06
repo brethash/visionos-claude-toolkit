@@ -1,4 +1,4 @@
-# visionOS Developer Toolkit
+# visionOS <> Claude Developer Toolkit
 
 A set of shell scripts that close the log-streaming gap in Vision Pro development and wire directly into Claude Code's Monitor tool — giving you an AI-assisted build-deploy-debug loop where Claude watches your logs, reads the context around each error, and proposes fixes without you leaving your editor.
 
